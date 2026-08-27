@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop the latest 5G smartphones, Apple iPhones, Samsung Galaxy, Realme, iQOO, and Poco at best prices.">
+  <title>Smartphones & Mobile Phones | E-Zone Electronics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <span>SPECIAL MOBILE OFFERS</span> Get up to ₹15,000 Exchange Bonus on 5G Smartphones!
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="navbar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon">⚡</div>
+        <span>E-<span class="accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="product.html" class="nav-link active">Categories ▼</a>
+          <div class="dropdown-menu">
+            <a href="smartphone.html" class="dropdown-item">📱 Smartphones</a>
+            <a href="product.html?cat=laptops" class="dropdown-item">💻 Laptops</a>
+            <a href="refrigerator.html" class="dropdown-item">❄️ Refrigerators</a>
+            <a href="cooler.html" class="dropdown-item">💨 Air Coolers</a>
+            <a href="fan.html" class="dropdown-item">🌀 Ceiling Fans</a>
+            <a href="product.html?cat=accessories" class="dropdown-item">🎧 Audio & Headphones</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="product.html" class="nav-link">All Products</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="headerSearchInput" placeholder="Search smartphones...">
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" title="Wishlist" onclick="window.location.href='product.html'">
+          <span>❤️</span>
+          <span class="badge-count wishlist-badge" style="display:none;">0</span>
+        </button>
+
+        <button class="icon-btn open-cart-btn" title="View Cart">
+          <span>🛒</span>
+          <span class="badge-count cart-badge" style="display:none;">0</span>
+        </button>
+
+        <a href="login.html" class="btn-login"><span>👤</span> Login</a>
+        <button class="mobile-toggle" id="mobileMenuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Banner -->
+  <section class="catalog-header" style="background:linear-gradient(135deg, #1e1b4b 0%, #3b0764 100%);">
+    <h1>📱 Latest 5G Smartphones</h1>
+    <p>Flagship performance, pro-grade cameras, and lightning-fast charging from Apple, Samsung, Realme, and more.</p>
+  </section>
+
+  <!-- Products Section -->
+  <main class="section">
+    <div class="section-container">
+      <div class="product-grid">
+        <!-- iPhone 16 Pro -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-hot">Hot</span></div>
+          <button class="btn-wishlist" data-id="phone-1">🤍</button>
+          <div class="product-img-box">
+            <img src="IPHONE16.webp" alt="iPhone 16 Pro">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-1')">Quick View</button>
+          </div>
+          <span class="product-category">Apple</span>
+          <h3 class="product-title">Apple iPhone 16 Pro</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.9)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹1,19,999</span>
+            <span class="original-price">₹1,34,999</span>
+            <span class="discount-tag">11% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-1">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-1'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Samsung Galaxy S24 Ultra -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-sale">Sale</span></div>
+          <button class="btn-wishlist" data-id="phone-2">🤍</button>
+          <div class="product-img-box">
+            <img src="samsung.webp" alt="Samsung Galaxy S24 Ultra">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-2')">Quick View</button>
+          </div>
+          <span class="product-category">Samsung</span>
+          <h3 class="product-title">Samsung Galaxy S24 Ultra</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.8)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹1,04,999</span>
+            <span class="original-price">₹1,29,999</span>
+            <span class="discount-tag">19% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-2">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-2'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Realme 13 Pro+ -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-new">New</span></div>
+          <button class="btn-wishlist" data-id="phone-3">🤍</button>
+          <div class="product-img-box">
+            <img src="realme.webp" alt="Realme 13 Pro+">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-3')">Quick View</button>
+          </div>
+          <span class="product-category">Realme</span>
+          <h3 class="product-title">Realme 13 Pro+ 5G</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.6)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹26,999</span>
+            <span class="original-price">₹32,999</span>
+            <span class="discount-tag">18% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-3">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-3'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- iQOO Neo 9 Pro -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-hot">Gaming</span></div>
+          <button class="btn-wishlist" data-id="phone-4">🤍</button>
+          <div class="product-img-box">
+            <img src="IOQQ.webp" alt="iQOO Neo 9 Pro">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-4')">Quick View</button>
+          </div>
+          <span class="product-category">iQOO</span>
+          <h3 class="product-title">iQOO Neo 9 Pro 5G</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.7)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹34,999</span>
+            <span class="original-price">₹39,999</span>
+            <span class="discount-tag">12% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-4">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-4'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- POCO X6 Pro -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-sale">Best Value</span></div>
+          <button class="btn-wishlist" data-id="phone-5">🤍</button>
+          <div class="product-img-box">
+            <img src="POCO65.webp" alt="POCO X6 Pro">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-5')">Quick View</button>
+          </div>
+          <span class="product-category">POCO</span>
+          <h3 class="product-title">POCO X6 Pro 5G</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.5)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹24,999</span>
+            <span class="original-price">₹28,999</span>
+            <span class="discount-tag">14% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-5">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-5'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Realme Narzo 60x -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-new">Budget King</span></div>
+          <button class="btn-wishlist" data-id="phone-6">🤍</button>
+          <div class="product-img-box">
+            <img src="REALME61.webp" alt="Realme Narzo 60x">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-6')">Quick View</button>
+          </div>
+          <span class="product-category">Realme</span>
+          <h3 class="product-title">Realme Narzo 60x 5G</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.4)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹13,999</span>
+            <span class="original-price">₹16,999</span>
+            <span class="discount-tag">17% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-6">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-6'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Lava Agni 2 -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-hot">Made in India</span></div>
+          <button class="btn-wishlist" data-id="phone-7">🤍</button>
+          <div class="product-img-box">
+            <img src="LAVA.jpg" alt="Lava Agni 2">
+            <button class="quick-view-btn" onclick="App.openQuickView('phone-7')">Quick View</button>
+          </div>
+          <span class="product-category">LAVA</span>
+          <h3 class="product-title">Lava Agni 2 5G Curved</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.5)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹17,999</span>
+            <span class="original-price">₹23,999</span>
+            <span class="discount-tag">25% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="phone-7">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('phone-7'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>🛒 Shopping Cart</h3>
+      <button class="close-cart-btn">&times;</button>
+    </div>
+    <div class="cart-items-list" id="cartItemsList"></div>
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Delivery:</span>
+        <span style="color:var(--success); font-weight:700;">FREE</span>
+      </div>
+      <div class="cart-summary-total">
+        <span>Subtotal:</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-primary" id="btnCheckoutDrawer" style="width:100%;">Proceed to Checkout 🔒</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-col footer-about">
+        <div class="brand-logo" style="color:white; margin-bottom:12px;">
+          <div class="logo-icon">⚡</div>
+          <span>E-Zone</span>
+        </div>
+        <p>Your premier online electronics destination for smartphones and smart tech.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">All Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="login.html">Login & Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul class="footer-links">
+          <li><a href="smartphone.html">Smartphones</a></li>
+          <li><a href="product.html?cat=laptops">Laptops</a></li>
+          <li><a href="refrigerator.html">Refrigerators</a></li>
+          <li><a href="cooler.html">Air Coolers</a></li>
+          <li><a href="fan.html">Ceiling Fans</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter-box">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive exclusive discounts on new smartphone releases.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 E-Zone Electronics Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

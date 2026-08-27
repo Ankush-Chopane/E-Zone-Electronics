@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buy high speed ceiling fans, BLDC energy saving fans from Crompton, Philips, and Bajaj at best discounts.">
+  <title>Ceiling Fans & Cooling | E-Zone Electronics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <span>SUMMER SAVINGS</span> Save up to 65% on BLDC Energy Efficient Ceiling Fans!
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="navbar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon">⚡</div>
+        <span>E-<span class="accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="product.html" class="nav-link active">Categories ▼</a>
+          <div class="dropdown-menu">
+            <a href="smartphone.html" class="dropdown-item">📱 Smartphones</a>
+            <a href="product.html?cat=laptops" class="dropdown-item">💻 Laptops</a>
+            <a href="refrigerator.html" class="dropdown-item">❄️ Refrigerators</a>
+            <a href="cooler.html" class="dropdown-item">💨 Air Coolers</a>
+            <a href="fan.html" class="dropdown-item">🌀 Ceiling Fans</a>
+            <a href="product.html?cat=accessories" class="dropdown-item">🎧 Audio & Headphones</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="product.html" class="nav-link">All Products</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="headerSearchInput" placeholder="Search ceiling fans...">
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" title="Wishlist" onclick="window.location.href='product.html'">
+          <span>❤️</span>
+          <span class="badge-count wishlist-badge" style="display:none;">0</span>
+        </button>
+
+        <button class="icon-btn open-cart-btn" title="View Cart">
+          <span>🛒</span>
+          <span class="badge-count cart-badge" style="display:none;">0</span>
+        </button>
+
+        <a href="login.html" class="btn-login"><span>👤</span> Login</a>
+        <button class="mobile-toggle" id="mobileMenuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Banner -->
+  <section class="catalog-header" style="background:linear-gradient(135deg, #115e59 0%, #0d9488 100%);">
+    <h1>🌀 High-Speed Ceiling Fans</h1>
+    <p>Silent breeze, high air delivery, and low power consumption from trusted household brands.</p>
+  </section>
+
+  <!-- Products Section -->
+  <main class="section">
+    <div class="section-container">
+      <div class="product-grid">
+        <!-- Crompton Breeze Pro -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-sale">Sale</span></div>
+          <button class="btn-wishlist" data-id="fan-1">🤍</button>
+          <div class="product-img-box">
+            <img src="fame-electrical-ceiling-fan.jpg" alt="Crompton Breeze Pro">
+            <button class="quick-view-btn" onclick="App.openQuickView('fan-1')">Quick View</button>
+          </div>
+          <span class="product-category">Crompton</span>
+          <h3 class="product-title">Crompton Breeze Pro 1200mm</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.6)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹2,499</span>
+            <span class="original-price">₹3,499</span>
+            <span class="discount-tag">28% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="fan-1">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('fan-1'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Bajaj Maxima -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-hot">Popular</span></div>
+          <button class="btn-wishlist" data-id="fan-2">🤍</button>
+          <div class="product-img-box">
+            <img src="fan5.webp" alt="Bajaj Maxima">
+            <button class="quick-view-btn" onclick="App.openQuickView('fan-2')">Quick View</button>
+          </div>
+          <span class="product-category">Bajaj</span>
+          <h3 class="product-title">Bajaj Maxima High-Speed Fan</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.5)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹2,199</span>
+            <span class="original-price">₹2,999</span>
+            <span class="discount-tag">26% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="fan-2">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('fan-2'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Philips Auretta -->
+        <div class="product-card">
+          <div class="product-badge-wrap"><span class="badge badge-new">New</span></div>
+          <button class="btn-wishlist" data-id="fan-3">🤍</button>
+          <div class="product-img-box">
+            <img src="fan8.webp" alt="Philips Auretta">
+            <button class="quick-view-btn" onclick="App.openQuickView('fan-3')">Quick View</button>
+          </div>
+          <span class="product-category">Philips</span>
+          <h3 class="product-title">Philips Auretta Decorative Fan</h3>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span class="rating-count">(4.7)</span></div>
+          <div class="product-price-box">
+            <span class="current-price">₹3,299</span>
+            <span class="original-price">₹4,499</span>
+            <span class="discount-tag">26% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary btn-sm btn-add-cart" data-id="fan-3">🛒 Add to Cart</button>
+            <button class="btn btn-accent btn-sm" onclick="Cart.addItem('fan-3'); App.openCheckout();">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>🛒 Shopping Cart</h3>
+      <button class="close-cart-btn">&times;</button>
+    </div>
+    <div class="cart-items-list" id="cartItemsList"></div>
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Delivery:</span>
+        <span style="color:var(--success); font-weight:700;">FREE</span>
+      </div>
+      <div class="cart-summary-total">
+        <span>Subtotal:</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-primary" id="btnCheckoutDrawer" style="width:100%;">Proceed to Checkout 🔒</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-col footer-about">
+        <div class="brand-logo" style="color:white; margin-bottom:12px;">
+          <div class="logo-icon">⚡</div>
+          <span>E-Zone</span>
+        </div>
+        <p>Premium online electronics destination for home comfort and energy-saving cooling solutions.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">All Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="login.html">Login & Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul class="footer-links">
+          <li><a href="smartphone.html">Smartphones</a></li>
+          <li><a href="product.html?cat=laptops">Laptops</a></li>
+          <li><a href="refrigerator.html">Refrigerators</a></li>
+          <li><a href="cooler.html">Air Coolers</a></li>
+          <li><a href="fan.html">Ceiling Fans</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter-box">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive appliance deals and seasonal discounts.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 E-Zone Electronics Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

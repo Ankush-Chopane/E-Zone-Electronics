@@ -1,0 +1,226 @@
+/* ==========================================================================
+   Product Catalog & Category Showcase Styles
+   ========================================================================== */
+
+.catalog-header {
+  background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+  color: white;
+  padding: 50px 24px;
+  text-align: center;
+}
+
+.catalog-header h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.catalog-header p {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.catalog-layout {
+  max-width: 1320px;
+  margin: 40px auto 80px;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+/* Catalog Sidebar / Filter Panel */
+.filter-sidebar {
+  background: white;
+  border: 1px solid var(--light-border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 90px;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--light-border);
+}
+
+.filter-header h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark-bg);
+}
+
+.reset-filter-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-group {
+  margin-bottom: 24px;
+}
+
+.filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.filter-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--dark-bg);
+  margin-bottom: 12px;
+}
+
+.category-filter-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.category-filter-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.category-filter-item:hover, .category-filter-item.active {
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.category-filter-item .count {
+  background: var(--light-bg);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.category-filter-item.active .count {
+  background: white;
+  color: var(--primary);
+}
+
+/* Price Range Slider */
+.price-range-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.price-range-box input[type="range"] {
+  accent-color: var(--primary);
+  width: 100%;
+}
+
+.price-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+/* Catalog Top Toolbar */
+.catalog-toolbar {
+  background: white;
+  border: 1px solid var(--light-border);
+  border-radius: 14px;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.results-count {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.results-count span {
+  color: var(--dark-bg);
+  font-weight: 700;
+}
+
+.sort-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-container label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.sort-select {
+  padding: 8px 14px;
+  border: 1px solid var(--light-border);
+  border-radius: 8px;
+  background: var(--light-bg);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--dark-bg);
+  outline: none;
+  cursor: pointer;
+}
+
+/* Empty Catalog Feedback */
+.no-results-box {
+  text-align: center;
+  padding: 80px 20px;
+  grid-column: 1 / -1;
+  background: white;
+  border: 1px dashed var(--light-border);
+  border-radius: 16px;
+}
+
+.no-results-box h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.no-results-box p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 992px) {
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-sidebar {
+    position: static;
+  }
+}
